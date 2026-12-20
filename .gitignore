@@ -1,0 +1,15 @@
+bin/
+obj/
+build/
+dist/
+__pycache__/
+*.pyc
+*.pdb
+*.obj
+settings_original.dat
+settings_backup_*.dat
+localconfig_backup_*.vdf
+fps_*.csv
+fps-summary.txt
+*.pid
+*.log
